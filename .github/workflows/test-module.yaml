@@ -57,7 +57,7 @@ jobs:
             any::xgboost
             github::topepo/caret@ab5687833ff1094b73e69003a98043454d16aa25
             github::PredictiveEcology/SHAPforxgboost@c7283f152c85cf6dd7eb7b53735992189b956c67
-            github::PredictiveEcology/reproducible@039357e9e9cf2e8c8db2d73cfca7420ab34f5b91
+            github::PredictiveEcology/reproducible@29209d04fc6e3a4353b7c4a41bd133c82bec81b7
 
       - name: Run tests
         run: Rscript tests/run-tests.R
